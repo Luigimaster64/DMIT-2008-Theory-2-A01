@@ -39,8 +39,19 @@
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
         "url": "https://www.linkedin.com/in/sean-keast-30a22232a/"
+      },
+      {
+        "ariaLabel": "dribble profile",
+        "screenReaderLabel": "Dribble Profile",
+        "icon": "ri:dribbble-fill",
+        "url": "https://dribbble.com"
       }
     ],
+    "supportLink": {
+      "url": "https://ko-fi.com",
+      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
+      "imageAlt": "I don't have a Kofi"
+    },
     "image": {
       "src": "/me.webp",
       "alt": "Not actually me"
